@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From GIS Automation to Agentic GIS — From Rules to Reasoning</title>
+<style>
+  :root{
+    --bg1:#0A0F1A; --bg2:#202A60; --text:#EAF0FF; --muted:#b8c3ff; --accent:#00FFFF;
+    --border:#3a4a86; --card:#0f1a3b; --good:#00C78C; --warn:#FFAA00;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text);font-family:Inter,"Segoe UI",Arial,sans-serif}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px}
+  h1{margin:0 0 6px;font-size:30px;letter-spacing:.2px;color:var(--accent)}
+  p.subtitle{margin:0 0 18px;color:var(--muted);font-size:14px}
+  .card{background:rgba(10,15,26,.35);border:1px solid var(--border);border-radius:18px;padding:18px}
+  table{width:100%;border-collapse:separate;border-spacing:0 10px;margin-top:8px}
+  th,td{padding:12px 14px;border-radius:12px;vertical-align:top}
+  th{background:#152554;color:#cfe1ff;font-weight:700;font-size:14px;text-align:left;border:1px solid var(--border)}
+  td{background:#f7f9ff;color:#0f1a2f;border:1px solid #dbe3ff}
+  .rowhead{background:#e7eeff;color:#0f1a2f;font-weight:700}
+  .tag{display:inline-block;margin:2px 6px 0 0;padding:4px 8px;border-radius:999px;background:#0e1f4a;border:1px solid var(--border);color:#cfe1ff;font-size:12px}
+  .note{margin-top:12px;color:#cfe1ff;font-size:12px}
+  .footer{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+  .right{color:#b8c3ff;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>From GIS Automation to Agentic GIS — From Rules to Reasoning</h1>
+  <p class="subtitle">How today’s workflows evolve when we add an agentic layer (LLMs + LangChain + ArcGIS Knowledge) as a non‑disruptive side‑car.</p>
+
+  <div class="card">
+    <table>
+      <tr>
+        <th class="rowhead">Aspect</th>
+        <th>Today — GIS Automation</th>
+        <th>Agentic GIS — What’s New</th>
+      </tr>
+      <tr>
+        <td class="rowhead">Interaction</td>
+        <td>Forms, scripts, fixed filters, dashboards</td>
+        <td>Natural‑language questions & tasks; agents plan steps and call tools</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Reasoning</td>
+        <td>Predefined rules & geoprocessing models</td>
+        <td>LLM reasoning + policy interpretation (by‑laws, SOPs) with traceable steps</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Workflow</td>
+        <td>Single app automation (e.g., a model or script per task)</td>
+        <td>Multi‑agent orchestration across apps (Permit, Registry, EO, Environment)</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Data Context</td>
+        <td>Static layers or single‑system APIs</td>
+        <td>Semantic retrieval + Knowledge Graph linking parcels ↔ zones ↔ owners</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Action</td>
+        <td>Manual hand‑offs; scheduled jobs</td>
+        <td>Agents execute via ArcGIS API/ArcPy & Workflow Manager; trigger side‑car APIs</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Learning</td>
+        <td>No feedback loop</td>
+        <td>SPAR Reflect: results logged to ArcGIS Knowledge; prompts/rules improve</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Governance</td>
+        <td>User roles per app</td>
+        <td>ABAC/RBAC tokens for agent connectors; audit of actions & Cypher queries</td>
+      </tr>
+      <tr>
+        <td class="rowhead">Outcome</td>
+        <td>Maps & reports</td>
+        <td>Evidence‑based decisions (maps + reasoning trace + compliance status)</td>
+      </tr>
+    </table>
+
+    <div style="margin-top:10px">
+      <span class="tag">LLMs (GPT‑4o / Llama‑3 / Mistral)</span>
+      <span class="tag">LangChain / LangGraph</span>
+      <span class="tag">ArcGIS Knowledge (OpenCypher)</span>
+      <span class="tag">ArcGIS API for Python / ArcPy</span>
+      <span class="tag">FastAPI Side‑Car</span>
+      <span class="tag">ArcGIS Velocity / Image</span>
+    </div>
+
+    <div class="footer">
+      <div class="note">Agentic layer is additive — it augments existing systems without replacing them.</div>
+      <div class="right"><b>Aduri Sreenivas</b>, MicroCenter Gulf</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
